@@ -1,0 +1,6 @@
+@SemanticFitness.Api_HostAddress = http://localhost:5249
+
+GET {{SemanticFitness.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
